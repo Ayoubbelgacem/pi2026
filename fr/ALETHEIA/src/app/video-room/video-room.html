@@ -1,0 +1,11 @@
+<h2>Room en direct 🎥</h2>
+
+<div class="participants-info">
+  Participants: {{ peerCount + 1 }}
+</div>
+
+<div id="videoContainer" style="display: flex; flex-wrap: wrap; gap: 10px;">
+  <div *ngIf="peerCount === 0" class="waiting-message" style="padding: 20px; text-align: center; width: 100%;">
+    ⏳ En attente d'autres participants...
+  </div>
+</div>
